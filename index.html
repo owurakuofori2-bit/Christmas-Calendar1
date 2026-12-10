@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P4wins | Christmas Advent Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="top-decoration">🎄 ✨ 🎁 ✨ 🎄</div>
+    <p class="eyebrow">THE MAGIC OF DECEMBER</p>
+    <h1>P4wins' Christmas<br><span>Advent Calendar</span></h1>
+    <p class="intro">
+      24 little doors. 24 surprises. Open one and discover some Christmas magic!
+    </p>
+    <div class="lights">⭐ ❄️ ⭐ ❄️ ⭐</div>
+  </header>
+
+  <main>
+    <section class="calendar-section">
+      <h2>🎁 Open Your Christmas Doors</h2>
+      <p class="instruction">Choose a number below to reveal your surprise.</p>
+
+      <div class="calendar" id="calendar"></div>
+    </section>
+
+    <section class="message-section">
+      <div class="message-card" id="messageCard">
+        <div class="gift-icon">🎁</div>
+        <h2 id="messageTitle">Your surprise awaits!</h2>
+        <p id="messageText">
+          Choose a Christmas door above to reveal a special message.
+        </p>
+        <button id="closeMessage">Close</button>
+      </div>
+    </section>
+
+    <section class="friend-section">
+      <h2>💌 Leave P4wins a Message</h2>
+      <p>Write a little Christmas message below!</p>
+
+      <form id="messageForm">
+        <input id="friendName" type="text"
+          placeholder="Your name" required>
+        <textarea id="friendMessage"
+          placeholder="Write your Christmas message..."
+          required></textarea>
+        <button type="submit">Send Message ❤️</button>
+      </form>
+
+      <p id="formStatus" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div>🎄 ⭐ 🎅 ⭐ 🎄</div>
+    <h2>Merry Christmas!</h2>
+    <p>Made with love for P4wins © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

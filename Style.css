@@ -1,0 +1,232 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff8e9;
+  color: #751e24;
+}
+
+.hero {
+  background: linear-gradient(135deg, #771c24, #b82d32);
+  color: white;
+  text-align: center;
+  padding: 55px 20px 65px;
+  border-bottom: 7px solid #e8b93f;
+}
+
+.top-decoration {
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  color: #ffdb70;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 7vw, 65px);
+  margin: 20px 0;
+  line-height: 1.15;
+}
+
+h1 span {
+  color: #ffda65;
+}
+
+.intro {
+  max-width: 550px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.lights {
+  margin-top: 25px;
+  font-size: 25px;
+}
+
+.calendar-section {
+  max-width: 950px;
+  margin: 55px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.calendar-section h2,
+.friend-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.instruction {
+  color: #795e50;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.door {
+  min-height: 115px;
+  border: 2px solid #f1cc66;
+  border-radius: 13px;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(145deg, #b72e34, #781d25);
+  box-shadow: 0 6px 12px #67202022;
+  transition: .25s;
+}
+
+.door:nth-child(3n) {
+  background: linear-gradient(145deg, #267348, #145333);
+}
+
+.door:nth-child(2n) {
+  background: linear-gradient(145deg, #f3cf64, #d69c29);
+  color: #742027;
+}
+
+.door:hover {
+  transform: translateY(-6px) scale(1.03);
+}
+
+.door.opened {
+  border-color: #267348;
+  outline: 3px solid #267348;
+}
+
+.door span {
+  display: block;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.message-section {
+  padding: 10px 20px 50px;
+}
+
+.message-card {
+  display: none;
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  border: 2px solid #e8bd48;
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.message-card.show {
+  display: block;
+}
+
+.gift-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.message-card h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+  color: #a0272d;
+}
+
+.message-card p {
+  line-height: 1.8;
+  color: #59463c;
+}
+
+button {
+  border: none;
+  background: #a62630;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #761b24;
+}
+
+.friend-section {
+  background: #eaf1e8;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.friend-section p {
+  margin: 10px 0;
+}
+
+#messageForm {
+  max-width: 450px;
+  margin: 25px auto 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border: 1px solid #cbbd9c;
+  border-radius: 8px;
+  font: inherit;
+}
+
+textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+footer {
+  background: #731e26;
+  color: #ffda65;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', serif;
+  margin: 12px 0;
+}
+
+footer p {
+  color: white;
+  font-size: 12px;
+}
+
+@media (min-width: 650px) {
+  .calendar {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .calendar {
+    gap: 8px;
+  }
+
+  .door {
+    min-height: 90px;
+  }
+}
